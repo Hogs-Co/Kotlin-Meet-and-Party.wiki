@@ -17,6 +17,6 @@ Stworzenie aplikacji, ktora laczy jej uzytkownikow pozwalajac uzytkownikom o wsp
 Aplikacja mobilna na systemy Android (wersja potrzebna)
 
 ## 4. Jezyki i technologie (wiecej moze sie pojawic wraz z developementem)
-Kotlin, Firebase
+Kotlin, Firebase, Android Studio
 
 ## 5. Opis projektu (do zrobienia okolo 1000 znakow)
