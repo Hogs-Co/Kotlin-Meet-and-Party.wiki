@@ -1,4 +1,4 @@
-Welcome to the Kotlin-Meet-and-Party wiki!
+Welcome to the [Kotlin-Meet-and-Party](https://github.com/Hogs-Co/Kotlin-Meet-and-Party) [wiki](https://github.com/Hogs-Co/Kotlin-Meet-and-Party/wiki)!
 
 ## 1. Composition of the group
 ### 1.1. The whole project
