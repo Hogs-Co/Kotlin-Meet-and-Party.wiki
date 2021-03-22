@@ -17,10 +17,10 @@ Stworzenie aplikacji, ktora laczy jej uzytkownikow pozwalajac osobom o wspolnych
 Aplikacja mobilna na systemy Android (wersja potrzebna)
 
 ## 4. Jezyki i technologie (wiecej moze sie pojawic wraz z developementem)
-4.1 Środowiska
+### 4.1 Środowiska
 Android Studio
 
-4.2 Języki i Technologie
+### 4.2 Języki i Technologie
 Kotlin, Firebase
 
 ## 5. Opis projektu (do zrobienia okolo 1000 znakow)
