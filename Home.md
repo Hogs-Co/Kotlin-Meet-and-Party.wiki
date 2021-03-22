@@ -19,6 +19,7 @@ Aplikacja mobilna na systemy Android (wersja potrzebna)
 ## 4. Jezyki i technologie (wiecej moze sie pojawic wraz z developementem)
 4.1 Środowiska
 Android Studio
+
 4.2 Języki i Technologie
 Kotlin, Firebase
 
