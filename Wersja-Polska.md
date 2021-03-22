@@ -1,4 +1,4 @@
-Witaj w [Kotlin-Meet-and-Party](https://github.com/Hogs-Co/Kotlin-Meet-and-Party) [wiki](https://github.com/Hogs-Co/Kotlin-Meet-and-Party/wiki)!
+Witaj w [wiki](https://github.com/Hogs-Co/Kotlin-Meet-and-Party/wiki) projektu [Kotlin-Meet-and-Party](https://github.com/Hogs-Co/Kotlin-Meet-and-Party)!
 
 ## 1. Sklad grupy
 ### 1.1. Caly projekt
