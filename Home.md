@@ -11,12 +11,15 @@ Welcome to the Kotlin-Meet-and-Party wiki!
      - Shevchuk, Denis (Leader)
 
 ## 2. Tematyka projektu
-Stworzenie aplikacji, ktora laczy jej uzytkownikow pozwalajac uzytkownikom o wspolnych zainteresowaniach na spotkanie sie w tych samych miejscach zainteresowania - kluby, kina, teatry, puby, bary i tym podobne. Projekt bedzie testowany za pomoca aplikacji testowej zawartej w https://github.com/Hogs-Co/Firebase-Location-Emulation-MandP-subproject (nazwa moze ulec zmianie).
+Stworzenie aplikacji, ktora laczy jej uzytkownikow pozwalajac osobom o wspolnych zainteresowaniach na spotkanie się w miejscach które je interesują- kluby, kina, teatry, puby, bary i tym podobne. Projekt bedzie testowany za pomoca aplikacji testowej zawartej w https://github.com/Hogs-Co/Firebase-Location-Emulation-MandP-subproject (nazwa moze ulec zmianie).
 
 ## 3. Rodzaj aplikacji
 Aplikacja mobilna na systemy Android (wersja potrzebna)
 
 ## 4. Jezyki i technologie (wiecej moze sie pojawic wraz z developementem)
-Kotlin, Firebase, Android Studio
+4.1 Środowiska
+Android Studio
+4.2 Języki i Technologie
+Kotlin, Firebase
 
 ## 5. Opis projektu (do zrobienia okolo 1000 znakow)
